@@ -112,6 +112,10 @@ http://localhost:3000/products
 
 ![alt text](bai04.bt02.6.jpg)
 
+**Ảnh trên render**
+
+![alt text](renderbt02.jpg)
+
 ## 6. Triển khai ứng dụng trên Free Host
 
 Có thể sử dụng dịch vụ **Render** để triển khai ứng dụng Node.js miễn phí (theo điều kiện và chính sách gói miễn phí hiện hành).
