@@ -1,0 +1,25 @@
+
+{
+  "name": "bt02-product-management",
+  "version": "1.0.0",
+  "description": "Quan ly san pham bang Node.js va Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
+
+{
+  "name": "lmk-showroom",
+  "version": "1.0.0",
+  "description": "LMK SHOWROOM - NodeJS Product App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
+
