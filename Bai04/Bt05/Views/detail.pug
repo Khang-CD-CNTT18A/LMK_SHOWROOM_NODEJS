@@ -1,0 +1,24 @@
+
+extends layout
+
+block content
+  .card
+    h2= book.ten
+    p
+      strong Mã sách:
+      |  #{book.ma}
+    p
+      strong Tác giả:
+      |  #{book.tacgia}
+    p
+      strong Thể loại:
+      |  #{book.theloai}
+    p
+      strong Năm xuất bản:
+      |  #{book.nam}
+    p
+      strong Số lượng:
+      |  #{book.soluong}
+    .actions
+      a.btn(href=`/books/${book.id}/edit`) Sửa thông tin
+      a.btn(href="/books") Quay lại

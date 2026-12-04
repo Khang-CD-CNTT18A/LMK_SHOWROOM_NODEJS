@@ -1,0 +1,42 @@
+
+extends layout
+
+block content
+  h2 Danh sách sách
+
+  form(action="/books" method="GET")
+    input(type="text" name="q" placeholder="Tìm tên sách, tác giả, thể loại..." value=q)
+    button(type="submit") Tìm kiếm
+    a.btn(href="/books") Làm mới
+
+  p
+    a.btn(href="/books/new") + Thêm sách mới
+
+  if books.length
+    table
+      thead
+        tr
+          th Mã sách
+          th Tên sách
+          th Tác giả
+          th Thể loại
+          th Năm
+          th Số lượng
+          th Chức năng
+      tbody
+        each book in books
+          tr
+            td= book.ma
+            td= book.ten
+            td= book.tacgia
+            td= book.theloai
+            td= book.nam
+            td= book.soluong
+            td
+              .actions
+                a(href=`/books/${book.id}`) Xem
+                a(href=`/books/${book.id}/edit`) Sửa
+                form.inline(action=`/books/${book.id}/delete` method="POST" onsubmit="return confirm('Ban co chac muon xoa sach nay?')")
+                  button(type="submit") Xóa
+  else
+    p Không tìm thấy sách phù hợp.

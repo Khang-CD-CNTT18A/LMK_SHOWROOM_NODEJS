@@ -1,0 +1,31 @@
+
+extends layout
+
+block content
+  .card
+    h2= title
+
+    if error
+      p.error= error
+
+    form(action=action method="POST")
+      label Mã sách
+      input(type="text" name="ma" required value=book.ma || '')
+
+      label Tên sách
+      input(type="text" name="ten" required value=book.ten || '')
+
+      label Tác giả
+      input(type="text" name="tacgia" required value=book.tacgia || '')
+
+      label Thể loại
+      input(type="text" name="theloai" required value=book.theloai || '')
+
+      label Năm xuất bản
+      input(type="number" name="nam" required min="1000" max="2026" value=book.nam || '')
+
+      label Số lượng
+      input(type="number" name="soluong" required min="0" value=book.soluong || '')
+
+      button(type="submit") Lưu thông tin
+      a.btn(href="/books") Hủy
