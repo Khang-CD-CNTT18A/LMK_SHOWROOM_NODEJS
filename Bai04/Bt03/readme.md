@@ -103,3 +103,5 @@ Các bước thực hiện:
 3. Tạo Web Service mới và kết nối repository.
 4. Thiết lập:
    - Root Directory: `Bai04/Bt03
+   Hình ảnh trên render
+   ![alt text](bai04.bt03.7.jpg)
