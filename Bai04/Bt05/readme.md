@@ -125,9 +125,7 @@ Sử dụng Render để triển khai ứng dụng Node.js miễn phí (nếu g�
 
 ### Đường dẫn ứng dụng đã triển khai
 
-```text
-[THAY BẰNG URL RENDER THỰC TẾ SAU KHI DEPLOY THÀNH CÔNG]
-```
+[https://dashboard.render.com/web/srv-dc96qo6c6qcc7381t460/deploys/dep-dc96qomc6qcc7381t5h0]
 
 ### Kết luận
 Ứng dụng LMK BOOKSTORE đã vận dụng mô hình MVC trong Node.js và Express để xây dựng hệ thống quản lý sách với các chức năng thêm, xem, sửa, xóa và tìm kiếm. Ứng dụng có giao diện Pug, middleware ghi nhận hoạt động và xử lý lỗi.
