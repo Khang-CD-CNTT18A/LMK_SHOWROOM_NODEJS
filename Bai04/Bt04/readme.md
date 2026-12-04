@@ -160,7 +160,7 @@ Sau khi triển khai thành công, truy cập URL Render được cấp và ki�
 
 **GitHub:** https://github.com/Khang-CD-CNTT18A/LMK_SHOWROOM_NODEJS
 
-**Render URL:** Dán đường dẫn ứng dụng Render thực tế sau khi triển khai thành công.
+**Render URL:** [(https://dashboard.render.com/web/srv-dc96bugjo6nc73bl5v30/deploys/dep-dc96bv0jo6nc73bl60e0)]
 
 ### 5. Cập nhật ứng dụng trên hosting
 
