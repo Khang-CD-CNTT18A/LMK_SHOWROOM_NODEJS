@@ -1,0 +1,58 @@
+
+doctype html
+html
+  head
+    title LMK SHOWROOM - Tinh diem
+    style.
+      body {
+        font-family: Arial;
+        background: #111;
+        color: white;
+        display: flex;
+        justify-content: center;
+        padding: 40px 15px;
+      }
+      .container {
+        background: #222;
+        padding: 30px;
+        border-radius: 15px;
+        width: 100%;
+        max-width: 450px;
+      }
+      h1 { color: #d4af37; text-align: center; }
+      input {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0 18px;
+        box-sizing: border-box;
+        border-radius: 6px;
+        border: 1px solid #555;
+      }
+      button {
+        width: 100%;
+        padding: 13px;
+        background: #d4af37;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 6px;
+      }
+  body
+    .container
+      h1 LMK SHOWROOM
+      h3 TÍNH ĐIỂM HỌC TẬP
+
+      form(action="/result" method="POST")
+        label Họ và tên
+        input(type="text" name="hoten" required placeholder="Nhập họ tên")
+
+        label Điểm thường xuyên (20%)
+        input(type="number" name="thuongxuyen" min="0" max="10" step="0.1" required)
+
+        label Điểm giữa kỳ (30%)
+        input(type="number" name="giuaky" min="0" max="10" step="0.1" required)
+
+        label Điểm cuối kỳ (50%)
+        input(type="number" name="cuoiky" min="0" max="10" step="0.1" required)
+
+        button(type="submit") TÍNH ĐIỂM
