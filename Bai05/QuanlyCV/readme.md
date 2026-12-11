@@ -4,14 +4,18 @@
 
 Xây dựng ứng dụng quản lý công việc sử dụng Node.js, Express.js và MongoDB. Ứng dụng cung cấp các API cho phép thêm, xem, cập nhật, xóa và tìm kiếm công việc.
 
+Ứng dụng được triển khai trực tuyến trên Render và sử dụng MongoDB Atlas để lưu trữ dữ liệu.
+
 ## 2. Công nghệ sử dụng
 
 - Node.js
 - Express.js
 - MongoDB
+- MongoDB Atlas
 - Mongoose
 - Postman
 - Nodemon
+- Render
 
 ## 3. Chức năng chính
 
@@ -79,7 +83,7 @@ MONGODB_URI=mongodb://127.0.0.1:27017/quanlycv
 npm run dev
 ```
 
-Địa chỉ API:
+Địa chỉ API local:
 
 ```text
 http://localhost:3000
@@ -125,31 +129,53 @@ Trong đó:
 - `priority`: Mức độ ưu tiên (`low`, `medium`, `high`).
 - `status`: Trạng thái (`pending`, `in_progress`, `completed`).
 
-## 8. Hình ảnh minh chứng
+## 8. Triển khai trực tuyến trên Render
 
-### 8.1. Thêm công việc thành công trên Postman
+Ứng dụng đã được triển khai thành công trên Render.
 
-![alt text](quanlycv.1.jpg)
+**Đường dẫn ứng dụng:**
 
-### 8.2. Dữ liệu được lưu trong MongoDB Compass
+https://lmk-showroom-nodejs.onrender.com
 
-![alt text](quanlycv.2.jpg)
+**Đường dẫn API lấy danh sách công việc:**
 
-### 8.3. Kiểm tra dữ liệu không hợp lệ
+https://lmk-showroom-nodejs.onrender.com/api/tasks
 
-![alt text](quanlycv.3.jpg)
+### Công nghệ triển khai
 
-### 8.4. Kiểm tra chức năng lọc công việc
+- Render: Hosting ứng dụng Node.js.
+- MongoDB Atlas: Lưu trữ dữ liệu trực tuyến.
+- GitHub: Quản lý mã nguồn.
 
-![alt text](quanlycv.4.jpg)
+## 9. Hình ảnh minh chứng
 
-## 9. Kết quả
+### 9.1. Thêm công việc thành công trên Postman
 
-Ứng dụng đã xây dựng và kiểm tra các chức năng quản lý công việc thông qua Postman và MongoDB Compass.
+![alt text](quanlycv.1-1.jpg)
 
-Các thao tác thêm, xem, cập nhật, xóa và lọc công việc được thực hiện thông qua API.
+### 9.2. Dữ liệu được lưu trong MongoDB Compass
+
+![alt text](quanlycv.2-1.jpg)
+
+### 9.3. Kiểm tra dữ liệu không hợp lệ
+
+![alt text](quanlycv.3-1.jpg)
+
+### 9.4. Kiểm tra chức năng lọc công việc
+
+![alt text](quanlycv.4-1.jpg)
+
+## 10. Kết quả
+
+Ứng dụng đã được xây dựng bằng Node.js, Express.js và MongoDB.
+
+Đã triển khai ứng dụng thành công trên Render, kết nối cơ sở dữ liệu MongoDB Atlas và kiểm tra thành công chức năng lấy danh sách, thêm công việc bằng Postman.
+
+Các chức năng quản lý công việc được xây dựng thông qua REST API.
 
 ---
 
 **Bài tập:** Bai05 – QuanlyCV  
-**Môn học:** Lập trình Node.js
+**Môn học:** Lập trình Node.js  
+**Sinh viên:** Lâm Minh Khang  
+**Lớp:** CNTT18A
